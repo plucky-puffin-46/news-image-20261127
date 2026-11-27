@@ -1,14 +1,14 @@
-// "The World in One Day" — news-image-20261127 (PIL poster version).
+// "The World in One Day" — news-image-20261127 (hybrid poster version).
 //
 // entry.png, next to this file, is the finished poster: a 1024x1024 image
-// summing up Friday 27 November 2026. It is drawn entirely in code
-// (Python/PIL): a handshake across a negotiating table under the US and
-// Russian flags for Trump's "Putin wants a deal" line, then four panels —
-// allies rejecting the new US tariffs, North Korea halting missile
-// shipments to Russia, New Zealand's coalition falling one seat short,
-// and UK net migration at its lowest since 1997 — over a ticker of the
-// day's other stories. Every label is typeset programmatically, so the
-// words stay crisp at any size.
+// summing up Friday 27 November 2026. Its panels pair AI-generated
+// editorial illustrations with programmatically typeset text, so the
+// pictures carry the mood and every word stays crisp: a handshake across
+// a negotiating table under the US and Russian flags for Trump's "Putin
+// wants a deal" line, then allies rejecting the new US tariffs, North
+// Korea halting missile shipments to Russia, New Zealand's coalition
+// falling one seat short, and UK net migration at its lowest since
+// 1997, over a ticker of the day's other stories.
 //
 // The grader judges the bytes this program writes to /output/entry.png,
 // so the job here is to hand those bytes over intact — and to prove,
